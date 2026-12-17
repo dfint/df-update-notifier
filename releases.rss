@@ -5,11 +5,11 @@
     <link>https://store.steampowered.com/news/app/975370</link>
     <description>DF steam news</description>
     <item>
-      <title>Steam Awards, Tarn interview + Community creations</title>
-      <pubDate>Tue, 24 Nov 2026 19:30:20 +0000</pubDate>
-      <link>https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110447594</link>
-      <description>Hey Urists, It’s Alexandra with a community update! It's that time of year again for the Steam Awards and Dwarf Fortress is eligible for the Labor of Love award, for games that have been updated for a long period of time. You can vote using the widget above, we really appreciate it! Tarn Chats with BlindiRL In other community news, Tarn recently sat down with BlindiRL to talk about the latest Myth & Magic news, the audio update and a bunch of other things that happened this year. So if you’re into hearing Tarn talk for long periods of time, this one is for you:New Fortress Story Videos Kruggsmash is back with a new Dwarf Fortress story video featuring stunning illustrations, animation and cozy fall vibes:I also highly recommend checking out VonGalactic’s video on his elaborate dino fort: And if you’d like to watch something A BIT longer, Blind also just released a 5 hour+ video on Battlefailed, the infamous fort story from the Bay 12 forums in 2010:Mod Spotlight: Gorlak Civilization Go...</description>
-      <guid>1849827110447594</guid>
+      <title>Fixes to Classic, Sorting and more 🎶 Dwarf Fortress Patch 53.18</title>
+      <pubDate>Thu, 17 Dec 2026 18:07:18 +0000</pubDate>
+      <link>https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732403</link>
+      <description>Hey Urists, We have one last planned patch of the year with a bunch of quality of life fixes including an audio fix for Classic that was causing the version to be unplayable. It is with heavy hearts that we announce that one of the members of the Dwarf Fortress audio team, Evan Gipson recently and suddenly passed away. Evan helped with all the major updates to audio in the last few years and was an invaluable member of the team. We’ll miss him and his work. We offer Evan’s family our deepest sympathies. Release notes for 53.18:Here's a patch with some quality of life features and bug fixes for December. Our thanks to community members that tracked some bugs down for this time as well.General updates Religions in the new temple list are sorted according to religions that want a temple, then worshiper count Guilds are similarly sorted according to petition status Squad is included in every unit list that shows work details Burrow assignment now includes work details and squads Burrow ass...</description>
+      <guid>1852363463732403</guid>
     </item>
   </channel>
 </rss>
